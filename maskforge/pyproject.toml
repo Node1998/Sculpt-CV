@@ -1,0 +1,20 @@
+[project]
+name = "maskforge"
+version = "0.1.0"
+description = "Interactive object masking for video editors"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "opencv-contrib-python>=4.9", "PySide6>=6.6"]
+
+[project.optional-dependencies]
+sam2 = ["torch>=2.3"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+maskforge = "maskforge.app:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["maskforge*"]

@@ -1,0 +1,7 @@
+numpy>=1.26
+opencv-contrib-python>=4.9   # Apache-2.0; contrib gives cv2.ximgproc guided filter
+PySide6>=6.6                 # LGPL-3.0 (dynamic linking)
+torch>=2.3                   # BSD-3-Clause; required only for the SAM 2 backend
+pytest>=8.0                  # MIT; dev/test only
+# SAM 2 model code (Apache-2.0) is installed separately:
+#   pip install "git+https://github.com/facebookresearch/sam2.git"
